@@ -59,3 +59,4 @@ else:
     print("\nNo intervention needed at this time.")
 
 print("\nChange points detected on days:", change_points)
+#debuging
