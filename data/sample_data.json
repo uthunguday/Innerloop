@@ -1,0 +1,7 @@
+[
+  { "day": 1, "energy": 4, "focus": 4, "sleep": 7, "avoidance": false },
+  { "day": 2, "energy": 4, "focus": 3, "sleep": 6.5, "avoidance": false },
+  { "day": 3, "energy": 3, "focus": 3, "sleep": 6, "avoidance": false },
+  { "day": 4, "energy": 3, "focus": 2, "sleep": 5.5, "avoidance": true },
+  { "day": 5, "energy": 2, "focus": 2, "sleep": 5, "avoidance": true }
+]
